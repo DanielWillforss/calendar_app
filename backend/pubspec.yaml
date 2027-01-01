@@ -2,6 +2,7 @@ name: backend
 description: A sample command-line application.
 version: 1.0.0
 # repository: https://github.com/my_org/my_repo
+publish_to: none
 
 environment:
   sdk: ^3.10.8
@@ -9,6 +10,14 @@ environment:
 # Add regular dependencies here.
 dependencies:
   path: ^1.9.0
+  shelf: ^1.4.2
+  shelf_router: ^1.1.4
+  shelf_cors_headers: ^0.1.5
+  postgres: ^3.5.9
+  app_core:
+    git:
+      url: https://github.com/DanielWillforss/app_core.git
+      ref: main
 
 dev_dependencies:
   lints: ^6.0.0
